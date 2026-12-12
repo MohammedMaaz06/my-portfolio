@@ -1268,10 +1268,9 @@ img, svg, canvas { display: block; max-width: 100%; }
         </div>
 
         <div class="flex flex-wrap items-center gap-2">
-          <span class="font-mono text-xs text-slate-400 mr-2">6 projects</span>
-          <button type="button" onclick="filterProjects('all')" id="proj-filter-all" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white dark:bg-white dark:text-slate-900 transition">All (6)</button>
+          <span class="font-mono text-xs text-slate-400 mr-2">5 projects</span>
+          <button type="button" onclick="filterProjects('all')" id="proj-filter-all" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white dark:bg-white dark:text-slate-900 transition">All (5)</button>
           <button type="button" onclick="filterProjects('agentic')" id="proj-filter-agentic" class="px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 transition">Agents, LLM &amp; RAG (3)</button>
-          <button type="button" onclick="filterProjects('distributed')" id="proj-filter-distributed" class="px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 transition">Go &amp; Distributed Infra (2)</button>
           <button type="button" onclick="filterProjects('ml')" id="proj-filter-ml" class="px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 transition">ML &amp; Vision (2)</button>
         </div>
       </div>
@@ -1416,7 +1415,7 @@ img, svg, canvas { display: block; max-width: 100%; }
         <!-- =============================================================== -->
         <!-- PROJECT 02: Self-Healing Cloud Infrastructure (HealOps-AI)      -->
         <!-- =============================================================== -->
-        <article data-category="agentic distributed" class="project-card ed-card rounded-3xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+        <article data-category="agentic" class="project-card ed-card rounded-3xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
           
           <div class="lg:col-span-7 p-6 sm:p-8 sysmap-pattern border-b lg:border-b-0 lg:border-r border-slate-200/80 dark:border-slate-800 flex flex-col justify-between space-y-5 relative overflow-hidden">
             <div class="flex items-center justify-between gap-2">
@@ -1548,146 +1547,15 @@ img, svg, canvas { display: block; max-width: 100%; }
           </div>
         </article>
 
-        <!-- =============================================================== -->
-        <!-- PROJECT 03: Compute Control Plane (compute-control-plane)       -->
-        <!-- =============================================================== -->
-        <article data-category="distributed" class="project-card ed-card rounded-3xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
-          
-          <div class="lg:col-span-7 p-6 sm:p-8 sysmap-pattern border-b lg:border-b-0 lg:border-r border-slate-200/80 dark:border-slate-800 flex flex-col justify-between space-y-5 relative overflow-hidden">
-            <div class="flex items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="font-mono text-[11px] text-slate-500 dark:text-slate-400">Illustrative architecture</span>
-                <span class="px-2 py-0.5 rounded bg-violet-100 dark:bg-violet-950 text-violet-700 dark:text-violet-300 font-mono text-[10px] font-bold">SYSTEM MAP</span>
-              </div>
-              <span class="font-mono text-[10px] uppercase tracking-wider text-violet-600 dark:text-violet-400 flex items-center gap-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-violet-500 animate-ping"></span>
-                CONTAINER ORCHESTRATION IN GO
-              </span>
-            </div>
-
-            <div class="relative py-2">
-              <svg class="hidden sm:block absolute inset-0 w-full h-full pointer-events-none z-0" viewBox="0 0 600 180" fill="none">
-                <path d="M 80 55 C 150 55, 160 55, 225 55 C 290 55, 310 120, 375 120 C 440 120, 460 55, 525 55" stroke="#8B5CF6" stroke-width="1.6" stroke-opacity="0.38" class="svg-wire" />
-                <path d="M 80 125 C 150 125, 160 125, 225 125 C 290 125, 310 55, 375 55 C 440 55, 460 125, 525 125" stroke="#10B981" stroke-width="1.6" stroke-opacity="0.38" class="svg-wire" />
-                <circle r="4.5" fill="#8B5CF6">
-                  <animateMotion dur="2.7s" repeatCount="indefinite" path="M 80 55 C 150 55, 160 55, 225 55 C 290 55, 310 120, 375 120 C 440 120, 460 55, 525 55" />
-                </circle>
-                <circle r="4.5" fill="#10B981">
-                  <animateMotion dur="3.1s" begin="0.9s" repeatCount="indefinite" path="M 80 125 C 150 125, 160 125, 225 125 C 290 125, 310 55, 375 55 C 440 55, 460 125, 525 125" />
-                </circle>
-              </svg>
-
-              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 relative z-10">
-                <div class="space-y-2">
-                  <div class="font-mono text-[10px] font-semibold text-slate-400 uppercase">APIs</div>
-                  <div class="arch-node map3-node p-3 rounded-xl border-violet-400 dark:border-violet-600">
-                    <div class="font-semibold text-xs text-violet-700 dark:text-violet-300">REST (Gin)</div>
-                    <div class="text-[11px] text-slate-500">Swagger API docs</div>
-                  </div>
-                  <div class="arch-node map3-node p-3 rounded-xl">
-                    <div class="font-semibold text-xs text-slate-900 dark:text-white">gRPC APIs</div>
-                    <div class="text-[11px] text-slate-500">Go microservice</div>
-                  </div>
-                </div>
-
-                <div class="space-y-2">
-                  <div class="font-mono text-[10px] font-semibold text-blue-600 dark:text-blue-400 uppercase">Operations</div>
-                  <div class="arch-node map3-node p-3 rounded-xl">
-                    <div class="font-semibold text-xs text-slate-900 dark:text-white">Compute Instances</div>
-                    <div class="text-[11px] text-slate-500">Full lifecycle ops</div>
-                  </div>
-                  <div class="arch-node map3-node p-3 rounded-xl">
-                    <div class="font-semibold text-xs text-slate-900 dark:text-white">Images &amp; Snapshots</div>
-                    <div class="text-[11px] text-slate-500">Snapshot handling</div>
-                  </div>
-                </div>
-
-                <div class="space-y-2">
-                  <div class="font-mono text-[10px] font-semibold text-emerald-600 dark:text-emerald-400 uppercase">Repository Layer</div>
-                  <div class="arch-node map3-node p-3 rounded-xl">
-                    <div class="font-semibold text-xs text-slate-900 dark:text-white">PostgreSQL</div>
-                    <div class="text-[11px] text-slate-500">Relational database</div>
-                  </div>
-                  <div class="arch-node map3-node p-3 rounded-xl">
-                    <div class="font-semibold text-xs text-slate-900 dark:text-white">Redis</div>
-                    <div class="text-[11px] text-slate-500">In-memory store</div>
-                  </div>
-                </div>
-
-                <div class="space-y-2">
-                  <div class="font-mono text-[10px] font-semibold text-amber-600 dark:text-amber-400 uppercase">Instrumentation</div>
-                  <div class="arch-node map3-node p-3 rounded-xl">
-                    <div class="font-semibold text-xs text-slate-900 dark:text-white">Docker</div>
-                    <div class="text-[11px] text-slate-500">Container provisioning</div>
-                  </div>
-                  <div class="arch-node map3-node p-3 rounded-xl">
-                    <div class="font-semibold text-xs text-slate-900 dark:text-white">Prometheus</div>
-                    <div class="text-[11px] text-slate-500">Metrics instrumentation</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="flex items-center justify-between text-[11px] font-mono text-slate-400 pt-2 border-t border-slate-200/80 dark:border-slate-800">
-              <span>Modular repository-pattern codebase in Go</span>
-              <span>ARCHITECTURE</span>
-            </div>
-          </div>
-
-          <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between space-y-6">
-            <div class="space-y-4">
-              <div class="flex items-center justify-between font-mono text-xs">
-                <span class="text-violet-600 dark:text-violet-400 font-semibold">compute-control-plane</span>
-                <span class="text-slate-400 font-bold">03</span>
-              </div>
-
-              <div>
-                <h3 class="font-display text-2xl font-bold text-slate-900 dark:text-white">
-                  Compute Control Plane
-                </h3>
-                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mt-2">
-                  Developed a production-style container orchestration microservice in Go for provisioning and managing compute instances, including full lifecycle operations, image management, and snapshot handling.
-                </p>
-              </div>
-
-              <ul class="space-y-2 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                <li class="flex items-start gap-2">
-                  <span class="text-violet-600 font-bold">•</span>
-                  <span>Designed a modular, repository-pattern codebase exposing both REST (Gin) and gRPC APIs, backed by PostgreSQL and Redis, with Prometheus metrics instrumentation and Swagger API documentation.</span>
-                </li>
-              </ul>
-
-              <div class="flex flex-wrap gap-1.5">
-                <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 font-mono text-xs text-slate-700 dark:text-slate-300">Go</span>
-                <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 font-mono text-xs text-slate-700 dark:text-slate-300">Gin</span>
-                <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 font-mono text-xs text-slate-700 dark:text-slate-300">gRPC</span>
-                <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 font-mono text-xs text-slate-700 dark:text-slate-300">PostgreSQL</span>
-                <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 font-mono text-xs text-slate-700 dark:text-slate-300">Redis</span>
-                <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 font-mono text-xs text-slate-700 dark:text-slate-300">Docker</span>
-                <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 font-mono text-xs text-slate-700 dark:text-slate-300">Prometheus</span>
-              </div>
-            </div>
-
-            <div class="pt-4 border-t border-slate-200/80 dark:border-slate-800 flex items-center gap-3">
-              <button type="button" onclick="openCaseStudyModal('compute')" class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-blue-600 dark:bg-white dark:hover:bg-blue-400 text-white dark:text-slate-950 font-semibold text-xs transition">
-                Explore case study
-              </button>
-              <a href="https://github.com/MohammedMaaz06/compute-control-plane" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 flex items-center gap-1.5 transition">
-                <span>GitHub Repo</span>
-                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
-              </a>
-            </div>
-          </div>
-        </article>
 
       
-        <!-- PROJECTS 04-06: compact cards -->
+        <!-- PROJECTS 03-05: compact cards -->
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
           <article data-category="agentic" class="project-card ed-card rounded-3xl p-6 flex flex-col justify-between gap-4">
             <div class="space-y-3">
               <div class="flex items-center justify-between font-mono text-xs">
                 <span class="text-blue-600 dark:text-blue-400 font-semibold">code-archaeologist</span>
-                <span class="text-slate-400 font-bold">04</span>
+                <span class="text-slate-400 font-bold">03</span>
               </div>
               <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white">Code Archaeologist</h3>
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">A code intelligence engine that maps ASTs to a knowledge graph for impact analysis and RAG search, covered by 68 tests.</p>
@@ -1709,7 +1577,7 @@ img, svg, canvas { display: block; max-width: 100%; }
             <div class="space-y-3">
               <div class="flex items-center justify-between font-mono text-xs">
                 <span class="text-blue-600 dark:text-blue-400 font-semibold">SmartPackageCompliance</span>
-                <span class="text-slate-400 font-bold">05</span>
+                <span class="text-slate-400 font-bold">04</span>
               </div>
               <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white">Smart Package Compliance</h3>
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">An OCR API built for Smart India Hackathon 2026 that extracts 16 fields from product labels, covered by 92 tests.</p>
@@ -1730,7 +1598,7 @@ img, svg, canvas { display: block; max-width: 100%; }
             <div class="space-y-3">
               <div class="flex items-center justify-between font-mono text-xs">
                 <span class="text-blue-600 dark:text-blue-400 font-semibold">lumina</span>
-                <span class="text-slate-400 font-bold">06</span>
+                <span class="text-slate-400 font-bold">05</span>
               </div>
               <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white">Lumina <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-amber-600 dark:text-amber-400 font-mono text-[10px] font-bold uppercase">In progress</span></h3>
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">A CLIP-style vision-language model pretrained from scratch, reaching 71% top-10 image-text retrieval recall.</p>
@@ -2163,10 +2031,6 @@ img, svg, canvas { display: block; max-width: 100%; }
         <button type="button" onclick="openCaseStudyModal('healops'); closeCommandPalette();" class="cmd-item w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-between text-slate-700 dark:text-slate-200">
           <span>02 · Self-Healing Cloud Infrastructure (HealOps-AI)</span>
           <span class="font-mono text-[10px] text-emerald-600">Project 02</span>
-        </button>
-        <button type="button" onclick="openCaseStudyModal('compute'); closeCommandPalette();" class="cmd-item w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-between text-slate-700 dark:text-slate-200">
-          <span>03 · Compute Control Plane (Go / gRPC)</span>
-          <span class="font-mono text-[10px] text-violet-600">Project 03</span>
         </button>
         <button type="button" onclick="scrollToSection('experience-section'); closeCommandPalette();" class="cmd-item w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-between text-slate-700 dark:text-slate-200">
           <span>AI Engineer Intern at Procraft</span>
@@ -2830,16 +2694,6 @@ img, svg, canvas { display: block; max-width: 100%; }
           "• Implemented automated pre/post-fix metric comparison and Markdown incident-report generation summarizing root cause, remediation steps, and outcome.",
           "• Technologies: FastAPI, LangGraph, Next.js, Ollama (Llama 3.1), Docker, Prometheus"
         ]
-      },
-      compute: {
-        eyebrow: "ACADEMIC PROJECT 03",
-        title: "Compute Control Plane",
-        summary: "Developed a production-style container orchestration microservice in Go for provisioning and managing compute instances, including full lifecycle operations, image management, and snapshot handling.",
-        link: "https://github.com/MohammedMaaz06/compute-control-plane",
-        logs: [
-          "• Designed a modular, repository-pattern codebase exposing both REST (Gin) and gRPC APIs, backed by PostgreSQL and Redis, with Prometheus metrics instrumentation and Swagger API documentation.",
-          "• Technologies: Go, Gin, gRPC, PostgreSQL, Redis, Docker, Prometheus"
-        ]
       }
     };
 
@@ -2862,7 +2716,7 @@ img, svg, canvas { display: block; max-width: 100%; }
         const cats = (card.getAttribute('data-category') || '').split(' ');
         card.style.display = (category === 'all' || cats.includes(category)) ? '' : 'none';
       });
-      ['all', 'agentic', 'distributed', 'ml'].forEach(c => {
+      ['all', 'agentic', 'ml'].forEach(c => {
         const btn = document.getElementById(`proj-filter-${c}`);
         if (!btn) return;
         btn.className = c === category
